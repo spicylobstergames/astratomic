@@ -1,6 +1,6 @@
 # Astratomic
 
-[![Discord](https://img.shields.io/discord/865004050357682246?logo=discord&logoColor=white)](https://discord.gg/JFhxYBvxR8) 
+[![Discord](https://img.shields.io/discord/865004050357682246?logo=discord&logoColor=white)](https://discord.gg/G4U5dt2SmR)
 
 [![Screenshot from 2024-01-13 09-08-15](https://github.com/spicylobstergames/astratomic/assets/78173025/175de10d-fc7b-4fa3-813e-04705c480662)](https://youtu.be/bChefWqOmh0)
 
@@ -19,6 +19,8 @@ Powered by a similar engine as Noita, made from scratch with Rust.
 - Download the zip for your platform, unzip it and run the executable, it's that simple!
 
 ## Current State and Goals
+
+Right now the engine is going through a rewrite to use bones instead of bevy, with a bones wgpu renderer I implemented. The current state is actually nice but I want to clean it up and organize before committing to this repo and adding a public build! 
 
 **We currently implemented:**
   - Chunk system
