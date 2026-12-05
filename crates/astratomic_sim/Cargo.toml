@@ -1,0 +1,39 @@
+[package]
+name = "astratomic_sim"
+description = "Astratomic simulation code"
+license = "Apache-2.0"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+bones_framework.workspace = true
+bones_lib.workspace = true
+bones_ecs.workspace = true
+bones_asset.workspace = true
+bones_schema.workspace = true
+
+rapier2d.workspace = true
+redb.workspace = true
+zstd.workspace = true
+crossbeam-channel.workspace = true
+bitcode.workspace = true
+bytemuck.workspace = true
+glam.workspace = true
+serde.workspace = true
+ron.workspace = true
+thiserror.workspace = true
+tracing = "0.1"
+
+contour = "0.13"
+geo = "0.29"
+image = { version = "0.24", default-features = false, features = ["png"] }
+itertools = "0.15"
+puffin = "0.19"
+fastrand = "2.5"
+
+[dev-dependencies]
+bevy_tasks = "0.11"
+
